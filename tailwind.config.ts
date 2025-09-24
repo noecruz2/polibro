@@ -22,6 +22,7 @@ export default {
         primary: {
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))",
+          light: "hsl(var(--primary-light))",
         },
         secondary: {
           DEFAULT: "hsl(var(--secondary))",
@@ -57,6 +58,32 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        escom: {
+          blue: "hsl(var(--escom-blue))",
+          teal: "hsl(var(--escom-teal))",
+          green: "hsl(var(--escom-green))",
+          orange: "hsl(var(--escom-orange))",
+          purple: "hsl(var(--escom-purple))",
+          pink: "hsl(var(--escom-pink))",
+        },
+      },
+      backgroundImage: {
+        "gradient-hero": "var(--gradient-hero)",
+        "gradient-card": "var(--gradient-card)",
+        "gradient-unit-1": "var(--gradient-unit-1)",
+        "gradient-unit-2": "var(--gradient-unit-2)",
+        "gradient-unit-3": "var(--gradient-unit-3)",
+        "gradient-unit-4": "var(--gradient-unit-4)",
+        "gradient-unit-5": "var(--gradient-unit-5)",
+        "gradient-unit-6": "var(--gradient-unit-6)",
+      },
+      boxShadow: {
+        "card": "var(--shadow-card)",
+        "card-hover": "var(--shadow-card-hover)",
+        "modal": "var(--shadow-modal)",
+      },
+      transitionTimingFunction: {
+        "smooth": "cubic-bezier(0.4, 0, 0.2, 1)",
       },
       borderRadius: {
         lg: "var(--radius)",

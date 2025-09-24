@@ -17,8 +17,19 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 84% 4.9%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* ESCOM Brand Colors */
+    --primary: 233 47% 25%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 233 47% 45%;
+    --primary-gradient: linear-gradient(135deg, hsl(233 47% 25%), hsl(233 47% 35%));
+
+    /* IPN institutional colors */
+    --escom-blue: 233 47% 25%;
+    --escom-teal: 180 100% 35%;
+    --escom-green: 120 100% 35%;
+    --escom-orange: 25 100% 55%;
+    --escom-purple: 270 100% 35%;
+    --escom-pink: 320 100% 55%;
 
     --secondary: 210 40% 96.1%;
     --secondary-foreground: 222.2 47.4% 11.2%;
@@ -36,7 +47,26 @@ All colors MUST be HSL.
     --input: 214.3 31.8% 91.4%;
     --ring: 222.2 84% 4.9%;
 
-    --radius: 0.5rem;
+    --radius: 1rem;
+
+    /* Modern gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(233 47% 25%) 0%, hsl(233 47% 35%) 25%, hsl(180 100% 35%) 75%, hsl(120 100% 35%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%) 0%, hsl(0 0% 98%) 100%);
+    --gradient-unit-1: linear-gradient(135deg, hsl(200 100% 60%) 0%, hsl(200 100% 70%) 100%);
+    --gradient-unit-2: linear-gradient(135deg, hsl(25 100% 55%) 0%, hsl(25 100% 65%) 100%);
+    --gradient-unit-3: linear-gradient(135deg, hsl(120 100% 35%) 0%, hsl(120 100% 45%) 100%);
+    --gradient-unit-4: linear-gradient(135deg, hsl(270 100% 35%) 0%, hsl(270 100% 45%) 100%);
+    --gradient-unit-5: linear-gradient(135deg, hsl(320 100% 55%) 0%, hsl(320 100% 65%) 100%);
+    --gradient-unit-6: linear-gradient(135deg, hsl(260 100% 35%) 0%, hsl(320 100% 45%) 100%);
+
+    /* Elegant shadows */
+    --shadow-card: 0 4px 20px -2px hsl(233 47% 25% / 0.1);
+    --shadow-card-hover: 0 8px 30px -4px hsl(233 47% 25% / 0.15);
+    --shadow-modal: 0 20px 60px -10px hsl(233 47% 25% / 0.25);
+
+    /* Smooth transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
 
     --sidebar-background: 0 0% 98%;
 
